@@ -594,6 +594,7 @@ It does not add another subscriber, and it works with `rmw_zenoh_cpp` on the hos
  ``` bash
     sudo apt install ros-$ROS_DISTRO-ros2-pulse
     export RMW_IMPLEMENTATION=rmw_zenoh_cpp
+    export ROS_TOPIC_STATS_JITTER=1    # adds the longest gap to the log
     LD_PRELOAD=$(ros2 pkg prefix ros2_pulse)/lib/libros2_pulse.so ros2 run <package> <host node>
  ```
 
